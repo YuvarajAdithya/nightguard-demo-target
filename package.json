@@ -1,0 +1,13 @@
+{
+  "name": "nightguard-demo-target",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "build": "node --check src/server.js"
+  },
+  "dependencies": {
+    "lodash": "4.17.19",
+    "minimist": "1.2.5"
+  }
+}
